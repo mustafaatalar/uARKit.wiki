@@ -1,4 +1,4 @@
-1 Home
-2 Augmentation Concept
-3 Setup for XCode
-4 API References
+1. Home
+1. Augmentation Concept
+1. Setup for XCode
+1. API References
