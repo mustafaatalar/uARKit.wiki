@@ -1,0 +1,1 @@
+explain how to setup to use in Xcode project
