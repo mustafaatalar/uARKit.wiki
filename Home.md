@@ -9,4 +9,4 @@ For example calling that method creates an augmented image content in 1 meter fr
     world.addImage(imageName: "http://example.com/bird.png", position: coordinate(top:0, right:0, front:1))
 
 
-# This project need you to be successed, please contribute!**
+# This project needs you to be successed, please contribute!**
