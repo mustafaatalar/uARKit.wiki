@@ -6,6 +6,10 @@ If you set the factor to 1.0, it means fully related to real lighting. For examp
 
 # Set Coordinate Mode
 `setCoordinateMode(mode: CoordinateMode)`
+`public enum CoordinateMode {`
+     `case relative`
+     `case compass`
+`}`
 
 Each World runs in a Coordinate Mode [.relative or .compass]. Coordinate mode defines how to position the items which are created as type of coordinate. If the world is in relative mode, the item will be positioned according to the device facing direction. 
 
