@@ -5,7 +5,7 @@ World object has a lighting factor parameter between 0.0 and 1.0,  which control
 If you set the factor to 1.0, it means fully related to real lighting. For example in a bright environment items will be shown as they are. In a dark environment, they will be shown darker like they are part of real world.
 
 # Set Coordinate Mode
-`setCoordinateMode(mode: CoordinateMode)`
+     setCoordinateMode(mode: CoordinateMode)
 
      enum CoordinateMode {
         case relative
