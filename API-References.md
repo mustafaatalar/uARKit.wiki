@@ -17,3 +17,26 @@ Each World runs in a Coordinate Mode [.relative or .compass]. Coordinate mode de
 For example position of coordinate(top:1, right:2, front: 3) in relative mode means; 3 meters in direction of the device camera facing, 2 meter of right and 1 meter up.
 
 Position of coordinate(top:1, right:2, front: 3) in compass mode means; 3 meters in direction of north, 2 meter of east and 1 meter up.
+
+# Resetting the relative reference
+
+   resetRelativeCoordinate()
+
+Augmentation is done according to device orientation and position of the device when View is created. This method resets the reference of relative positions of augmented items according to position and orientation at the time it is called
+
+# Augmented Label
+
+label: text message to augment
+fontSize (optional): font size of text
+fontColor (optional): color of font
+fontName (optional): font name of type
+
+   addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica") -> Int
+This method augments the text message in label, at the first auto detected plane parallel to ground
+   2. addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int
+   3. addLabel(facingMe: Bool, label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int 
+
+label: text message to augment
+fontSize (optional): font size of text
+fontColor (optional): color of font
+fontName (optional): font name of type
