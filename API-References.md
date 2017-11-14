@@ -27,16 +27,20 @@ Augmentation is done according to device orientation and position of the device 
 # Augmented Label
 
 label: text message to augment
+
 fontSize (optional): font size of text
+
 fontColor (optional): color of font
+
 fontName (optional): font name of type
 
-   addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica") -> Int
-This method augments the text message in label, at the first auto detected plane parallel to ground
-   2. addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int
-   3. addLabel(facingMe: Bool, label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int 
+return value is the indice of item in array of items list
 
-label: text message to augment
-fontSize (optional): font size of text
-fontColor (optional): color of font
-fontName (optional): font name of type
+
+     addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica") -> Int
+This method augments the text message in label, on the first auto detected plane parallel to ground found at the middle point of the screen 
+     addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int
+This method augments the text message in label, at the position of coordinate
+     addLabel(facingMe: Bool, label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int 
+This method augments the text message in label, at the position of coordinate but according to the position of device.
+
