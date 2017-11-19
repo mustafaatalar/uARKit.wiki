@@ -8,9 +8,17 @@
 
 ![](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/howto1.png)
 
-4. Set custom class as uAR2DView for the View in ViewController
+4. Set custom class as uARView2D for the View in ViewController
 
 ![](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/howto2.png)
 ![](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/howto3.png)
 
+5. You will have an object instance named 'world2D' in ViewController. You can call the methods belong to uARWorld2D class described in API References page. At first you can set the global parameters:
+
+`    override func viewDidLoad() {
+        super.viewDidLoad()
+        // Do any additional setup after loading the view, typically from a nib.
+        world2D.setCoordinateMode(mode: .compass)
+        world2D.setLigtingFactor(factor: 1)
+    }`
 
