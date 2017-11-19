@@ -24,7 +24,9 @@ Position of coordinate(top:1, right:2, front: 3) in compass mode means; 3 meters
 
 Augmentation is done according to device orientation and position of the device when View is created. This method resets the reference of relative positions of augmented items according to position and orientation at the time it is called
 
-# Augmented Label
+# Augmenting Label
+
+     addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica") -> Int
 
 label: text message to augment
 
@@ -37,10 +39,12 @@ fontName (optional): font name of type
 return value is the indice of item in array of items list
 
 
-     addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica") -> Int
 This method augments the text message in label, on the first auto detected plane parallel to ground found at the middle point of the screen 
+
      addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int
 This method augments the text message in label, at the position of coordinate
+
+
      addLabel(facingMe: Bool, label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int 
 This method augments the text message in label, at the position of coordinate but according to the position of device.
 
