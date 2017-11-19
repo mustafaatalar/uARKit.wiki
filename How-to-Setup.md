@@ -16,9 +16,12 @@
 5. You will have an object instance named 'world2D' in ViewController. You can call the methods belong to uARWorld2D class described in API References page. At first you can set the global parameters:
 
 `    override func viewDidLoad() {
+
         super.viewDidLoad()
-        // Do any additional setup after loading the view, typically from a nib.
+
         world2D.setCoordinateMode(mode: .compass)
+
         world2D.setLigtingFactor(factor: 1)
+
     }`
 
