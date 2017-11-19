@@ -65,12 +65,12 @@ This method augments the image on the first auto detected plane parallel to grou
 imageName can be a file name in assets or an http:// or https:// url. If you want to use http:// you have to add below keys into info.plist file:
 
 
-<key>NSAppTransportSecurity</key>
-    <dict>
-        <!--Include to allow all connections (DANGER)-->
-        <key>NSAllowsArbitraryLoads</key>
-        <true/>
-    </dict>
+`<key>NSAppTransportSecurity</key>`
+    `<dict>`
+        `<!--Include to allow all connections (DANGER)-->`
+        `<key>NSAllowsArbitraryLoads</key>`
+        `<true/>`
+    `</dict>`
 
 ***
      addImage(imageName: String, position: coordinate) -> Int
