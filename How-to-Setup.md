@@ -16,6 +16,7 @@
 5. Add description into info.plist for camera access request
 
 `<key>NSCameraUsageDescription</key>`
+
 `<string>AR needs camera access</string> `
 
 6. You will have an object instance named 'world2D' in ViewController. You can call the methods belong to uARWorld2D class described in [API References](https://github.com/mustafaatalar/uARKit/wiki/API-References---uARWorld2D) page. At first you can set the global parameters:
