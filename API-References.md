@@ -39,7 +39,7 @@ fontName (optional): font name of type
 return value is the indice of item in array of items list
 
 
-This method augments the text message in label, on the first auto detected plane parallel to ground found at the middle point of the screen 
+This method augments the text message in label, on the first auto detected plane parallel to ground found at the middle point of the screen. 
 
 
 ***
@@ -56,3 +56,37 @@ This method augments the text message in label, at the position of coordinate.
      addLabel(facingMe: Bool, label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int 
 This method augments the text message in label, at the position of coordinate but according to the position of device if facingMe is true, otherwise it is same with above method. see the "facingMe concept" section on this page for more details.
 
+
+# Augmenting Image
+
+     addImage(imageName: String) -> Int
+This method augments the image on the first auto detected plane parallel to ground found at the middle point of the screen.
+
+imageName can be a file name in assets or an http:// or https:// url. If you want to use http:// you have to add below keys into info.plist file:
+
+
+<key>NSAppTransportSecurity</key>
+    <dict>
+        <!--Include to allow all connections (DANGER)-->
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+
+***
+     addImage(imageName: String, position: coordinate) -> Int
+
+This method augments the image at the position of coordinate.
+
+***
+
+     addImage(facingMe: Bool, imageName: String, position: coordinate) -> Int
+
+This method augments the timage, at the position of coordinate but according to the position of device if facingMe is true, otherwise it is same with above method. see the "facingMe concept" section on this page for more details.
+
+# Augmenting Video
+
+addVideo(videoName: String) -> Int
+
+addVideo(videoName: String, position: coordinate) -> Int
+
+addVideo(facingMe: Bool, videoName: String, position: coordinate) -> Int
