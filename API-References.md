@@ -41,8 +41,10 @@ return value is the indice of item in array of items list
 
 This method augments the text message in label, on the first auto detected plane parallel to ground found at the middle point of the screen 
 
+
      addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int
 This method augments the text message in label, at the position of coordinate
+
 
 
      addLabel(facingMe: Bool, label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int 
