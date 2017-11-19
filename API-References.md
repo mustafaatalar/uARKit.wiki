@@ -66,11 +66,15 @@ imageName can be a file name in assets or an http:// or https:// url. If you wan
 
 
 `<key>NSAppTransportSecurity</key>`
+
     `<dict>`
-        `<!--Include to allow all connections (DANGER)-->`
+
         `<key>NSAllowsArbitraryLoads</key>`
+
         `<true/>`
+
     `</dict>`
+
 
 ***
      addImage(imageName: String, position: coordinate) -> Int
