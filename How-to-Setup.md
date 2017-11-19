@@ -15,7 +15,7 @@
 
 5. You will have an object instance named 'world2D' in ViewController. You can call the methods belong to uARWorld2D class described in API References page. At first you can set the global parameters:
 
-      override func viewDidLoad() {
+        override func viewDidLoad() {
 
         super.viewDidLoad()
 
@@ -23,5 +23,5 @@
 
         world2D.setLigtingFactor(factor: 1)
 
-      }
+        }
 
