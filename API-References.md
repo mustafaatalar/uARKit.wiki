@@ -41,7 +41,7 @@ fontName (optional): font name of type
 return value is the indice of item in array of items list
 
 
-This method augments the text message in label, on the first auto detected plane parallel to ground found at the middle point of the screen. 
+This method augments the text message in label, on the first auto detected plane parallel to ground found at the middle point of the screen. Please see Auto detected plane concept in this page for more information.
 
 
 ***
@@ -62,7 +62,7 @@ This method augments the text message in label, at the position of coordinate bu
 # Augmenting Image
 
      addImage(imageName: String) -> Int
-This method augments the image on the first auto detected plane parallel to ground found at the middle point of the screen.
+This method augments the image on the first auto detected plane parallel to ground found at the middle point of the screen. Please see Auto detected plane concept in this page for more information.
 
 imageName can be a file name in assets or an http:// or https:// url. If you want to use http:// you have to add below keys into info.plist file:
 
@@ -88,7 +88,7 @@ This method augments the timage, at the position of coordinate but according to 
 # Augmenting Video
 
      addVideo(videoName: String) -> Int
-This method augments the video on the first auto detected plane parallel to ground found at the middle point of the screen.
+This method augments the video on the first auto detected plane parallel to ground found at the middle point of the screen. Please see Auto detected plane concept in this page for more information.
 
 videoName can be a file name in project bundle or an http:// or https:// url. If you want to use http:// you have to add below keys into info.plist file:
 
@@ -123,4 +123,9 @@ If your world runs in relative mode, objects in coordinate mode will be placed a
 # Compass Concept
 If your world runs in compass mode, objects in coordinate mode will be placed according to north direction,  wherever device is facing.
 
-![relative concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/compass-concept.png)
+![compass concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/compass-concept.png)
+
+# Auto Detected Plane Concept
+Auto detected plane is the plane in real world detected automatically by ARKit, intersecting the line which is going through the back of device. If you run the method to augment the item on auto detected plane, it will be placed on the plane in real world scene when it is detected.
+
+![auto detected plane concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/detected-plane-concept.png)
