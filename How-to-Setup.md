@@ -31,4 +31,4 @@
 
           _=world2D.addImage(imageName: "https://example.com/bird.png", position: coordinate(top: 0, right: 0, front: 3))
 
-      }
+        }
