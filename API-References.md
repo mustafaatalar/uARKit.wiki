@@ -110,3 +110,5 @@ This method augments the video, at the position of coordinate but according to t
 # facingMe Concept
 
 If you set the facingMe parameter to true, the augmented object will be placed to coordinate according to the device's orientation. You can think there is a straight line through the device's back camera, so front means X meter away on this ine, top means X meters above from this line, and right is X meters right of this line. 
+
+![facingMe concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/facingMe-concept.png)
