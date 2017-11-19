@@ -128,3 +128,4 @@ If your world runs in compass mode, objects in coordinate mode will be placed ac
 # Auto Detected Plane Concept
 Auto detected plane is the plane in real world detected automatically by ARKit, intersecting the line which is going through the back of device. If you run the method to augment the item on auto detected plane, it will be placed on the plane in real world scene when it is detected.
 
+![auto detected plane concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/detected-plane-concept.png)
