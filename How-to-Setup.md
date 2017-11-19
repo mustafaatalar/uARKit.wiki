@@ -13,7 +13,7 @@
 ![](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/howto2.png)
 ![](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/howto3.png)
 
-5. You will have an object instance named 'world2D' in ViewController. You can call the methods belong to uARWorld2D class described in API References page. At first you can set the global parameters:
+5. You will have an object instance named 'world2D' in ViewController. You can call the methods belong to uARWorld2D class described in [API References](https://github.com/mustafaatalar/uARKit/wiki/API-References---uARWorld2D) page. At first you can set the global parameters:
 
         override func viewDidLoad() {
 
