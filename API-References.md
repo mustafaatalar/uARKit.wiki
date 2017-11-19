@@ -12,11 +12,13 @@ If you set the factor to 1.0, it means fully related to real lighting. For examp
         case compass
      }
 
-Each World runs in a Coordinate Mode [.relative or .compass]. Coordinate mode defines how to position the items which are created as type of coordinate. If the world is in relative mode, the item will be positioned according to the device facing direction. 
+Each World runs in a Coordinate Mode [.relative or .compass]. Coordinate mode defines how to position the items which are created as type of coordinate. If the world is in relative mode, the item will be positioned according to the device facing direction. Please see relative concept section in this page.
 
 For example position of coordinate(top:1, right:2, front: 3) in relative mode means; 3 meters in direction of the device camera facing, 2 meter of right and 1 meter up.
 
-Position of coordinate(top:1, right:2, front: 3) in compass mode means; 3 meters in direction of north, 2 meter of east and 1 meter up.
+Position of coordinate(top:1, right:2, front: 3) in compass mode means; 3 meters in direction of north, 2 meter of east and 1 meter up. Please see compass concept section in this page.
+
+Default is relative mode.
 
 # Resetting the relative reference
 
@@ -112,3 +114,13 @@ This method augments the video, at the position of coordinate but according to t
 If you set the facingMe parameter to true, the augmented object will be placed to coordinate according to the device's orientation. You can think there is a straight line through the device's back camera, so front means X meter away on this ine, top means X meters above from this line, and right is X meters right of this line. 
 
 ![facingMe concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/facingMe-concept.png)
+
+# Relative Concept
+If your world runs in relative mode, objects in coordinate mode will be placed according to devices facing direction.
+
+![relative concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/relative-concept.png)
+
+# Compass Concept
+If your world runs in compass mode, objects in coordinate mode will be placed according to north direction,  wherever device is facing.
+
+![relative concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/compass-concept.png)
