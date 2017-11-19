@@ -26,8 +26,8 @@
         }
  
 6. You can call methods to augment in anywhere in ViewController. For example in a button click handler method:
-     @IBAction func buttonClicked(){
+    ` @IBAction func buttonClicked(){`
 
-     _=world2D.addImage(imageName: "https://example.com/bird.png", position: coordinate(top: 0, right: 0, front: 3))
+     `_=world2D.addImage(imageName: "https://example.com/bird.png", position: coordinate(top: 0, right: 0, front: 3))`
 
-     } 
+     `} `
