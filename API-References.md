@@ -85,8 +85,24 @@ This method augments the timage, at the position of coordinate but according to 
 
 # Augmenting Video
 
-addVideo(videoName: String) -> Int
+     addVideo(videoName: String) -> Int
+This method augments the video on the first auto detected plane parallel to ground found at the middle point of the screen.
 
-addVideo(videoName: String, position: coordinate) -> Int
+videoName can be a file name in project bundle or an http:// or https:// url. If you want to use http:// you have to add below keys into info.plist file:
 
-addVideo(facingMe: Bool, videoName: String, position: coordinate) -> Int
+
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+    </dict>
+
+***
+     addVideo(videoName: String, position: coordinate) -> Int
+
+This method augments the video at the position of coordinate.
+
+***
+     addVideo(facingMe: Bool, videoName: String, position: coordinate) -> Int
+
+This method augments the video, at the position of coordinate but according to the position of device if facingMe is true, otherwise it is same with above method. see the "facingMe concept" section on this page for more details.
