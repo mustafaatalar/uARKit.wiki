@@ -43,10 +43,10 @@ This method augments the text message in label, on the first auto detected plane
 
 
      addLabel(label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int
-This method augments the text message in label, at the position of coordinate
+This method augments the text message in label, at the position of coordinate.
 
 
 
      addLabel(facingMe: Bool, label: String, fontSize: CGFloat = 36, fontColor: UIColor = UIColor.white, fontName: String = "Helvetica", position: coordinate) -> Int 
-This method augments the text message in label, at the position of coordinate but according to the position of device.
+This method augments the text message in label, at the position of coordinate but according to the position of device if facingMe is true, otherwise it is same with above method. see the "facingMe concept" section on this page for more details.
 
