@@ -113,19 +113,19 @@ This method augments the video, at the position of coordinate but according to t
 
 If you set the facingMe parameter to true, the augmented object will be placed to coordinate according to the device's orientation. You can think there is a straight line through the device's back camera, so front means X meter away on this ine, top means X meters above from this line, and right is X meters right of this line. 
 
-![facingMe concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uARKit/facingMe-concept.png)
+![facingMe concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/facingMe-concept.png)
 
 # Relative Concept
 If your world runs in relative mode, objects in coordinate mode will be placed according to devices facing direction.
 
-![relative concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uARKit/relative-concept.png)
+![relative concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/relative-concept.png)
 
 # Compass Concept
 If your world runs in compass mode, objects in coordinate mode will be placed according to north direction,  wherever device is facing.
 
-![compass concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uARKit/compass-concept.png)
+![compass concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/compass-concept.png)
 
 # Auto Detected Plane Concept
 Auto detected plane is the plane in real world detected automatically by ARKit, intersecting the line which is going through the back of device. If you run the method to augment the item on auto detected plane, it will be placed on the plane in real world scene when it is detected.
 
-![auto detected plane concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uARKit/autodetected-plane-concept.png)
+![auto detected plane concept](https://raw.githubusercontent.com/mustafaatalar/wiki-files/master/uarkit/autodetected-plane-concept.png)
